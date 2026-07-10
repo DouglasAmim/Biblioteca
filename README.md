@@ -46,13 +46,13 @@ Antes de executar o projeto, é necessário possuir instalado:
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+git clone https://github.com/DouglasAmim/biblioteca/
 ```
 
 ### 2. Entre na pasta do projeto
 
 ```bash
-cd NOME-DO-REPOSITORIO
+cd biblioteca
 ```
 
 ### 3. Crie um ambiente virtual
